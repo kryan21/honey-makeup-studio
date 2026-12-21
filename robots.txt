@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://honeysmakeupstudio.com/sitemap.xml
+Sitemap: https://honeymakeupstudio.com/sitemap.xml
